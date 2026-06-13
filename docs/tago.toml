@@ -1,0 +1,10 @@
+title       = "dblp"
+baseURL     = "https://dblp-cli.tamnd.com/"
+description = "Search DBLP computer science bibliography"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/dblp-cli"
